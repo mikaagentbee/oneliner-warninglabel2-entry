@@ -4,7 +4,7 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const LABEL =
-  "WARNING: This human will check the fridge twice knowing nothing new appeared, then eat standing up in front of it.";
+  "WARNING: This human will open the fridge twice, find nothing new, and eat standing up in front of it anyway.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? join(process.cwd(), "output");
 mkdirSync(outDir, { recursive: true });
